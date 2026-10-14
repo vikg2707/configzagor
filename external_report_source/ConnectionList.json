@@ -1,0 +1,27 @@
+{
+  "user": "ГоловкоВВ",
+  "password_prompt": "once_per_run",
+  "password_storage": "none",
+  "bases": [
+    {"name": "KnyajiyZaton", "server": "10.88.88.2", "ref": "KnyajiyZaton"},
+    {"name": "Perova", "server": "10.88.88.5", "ref": "Perova"},
+    {"name": "Raskova", "server": "10.88.88.6", "ref": "Raskova"},
+    {"name": "Prilujna", "server": "10.88.88.7", "ref": "Prilujna"},
+    {"name": "Jordan", "server": "10.88.88.8", "ref": "Jordan"},
+    {"name": "Pravdy", "server": "10.88.88.9", "ref": "Pravdy"},
+    {"name": "Mishina", "server": "10.88.88.3", "ref": "Mishina"},
+    {"name": "Zagorska", "server": "ZAGORSERV", "ref": "Zagorska"}
+  ],
+  "default_filters": {
+    "item_search": "",
+    "manufacturer": "",
+    "last_supplier": "",
+    "pharmacy": "all",
+    "positive_stock_only": true
+  },
+  "excluded": [
+    "Yakira",
+    "C:\\Users\\vikg2\\Documents\\InfoBase",
+    "C:\\Users\\vikg2\\Documents\\InfoBase1"
+  ]
+}
