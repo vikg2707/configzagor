@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.16">
+	<Item id="2bedec80-d2e7-405b-b9b0-225ecce5fa40">
+		<Name>Apteka1ДоставкаКиев</Name>
+		<Code>Apteka1 доставка Киев</Code>
+		<Description/>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="6d6b30c4-30d8-462f-9bd1-52cd0a3b0c97">
+		<Name>Apteka1netДругойГород</Name>
+		<Code>Apteka1.net другой город</Code>
+		<Description/>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="94455d01-1639-49cd-8509-aaa0d2bd5fe1">
+		<Name>dokocomua</Name>
+		<Code>doko.com.ua</Code>
+		<Description/>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="5ca8d766-958c-4ac9-b962-34ec4200f7f5">
+		<Name>kosmofarm</Name>
+		<Code>kosmofarm</Code>
+		<Description/>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="c0e0855f-a8c1-4df9-9004-172d3a3ab55c">
+		<Name>kosmofarmКиев</Name>
+		<Code>kosmofarm Киев</Code>
+		<Description/>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="d389fdc6-2aa3-4771-b65b-f22f4a11f043">
+		<Name>kosmofarmУкраина</Name>
+		<Code>kosmofarm Украина</Code>
+		<Description/>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="38c96c4c-8fc7-44f7-9b71-7b4a4a8b3823">
+		<Name>Аптека1</Name>
+		<Code>Аптека 1</Code>
+		<Description/>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="345991f6-7f67-4e7b-be1a-de5bac06082e">
+		<Name>Сайт1</Name>
+		<Code>Сайт 1</Code>
+		<Description/>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="390d4531-7e40-4f7a-8e84-e326088f6a14">
+		<Name>Сайт1доставкаКиев</Name>
+		<Code>Сайт 1 доставка Киев</Code>
+		<Description/>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="a6813700-23bc-4acb-ba5c-6f62a706fc10">
+		<Name>Сайт1другойгород</Name>
+		<Code>Сайт 1 другой город</Code>
+		<Description/>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="6731ad50-1b99-45f0-9d83-21d81b061eee">
+		<Name>СайтLikiE</Name>
+		<Code>Сайт Liki E</Code>
+		<Description/>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="7acc73a4-9fd1-4087-8846-a2642ecd0b42">
+		<Name>САЙТ_24</Name>
+		<Code>САЙТ_ 24</Code>
+		<Description/>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="0b64fff3-b7f3-44c6-9325-a9c1e1704d87">
+		<Name>САЙТ_АльгоФарм</Name>
+		<Code>САЙТ_ Альго-Фарм</Code>
+		<Description/>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="518d86b4-e2f6-4e30-9da0-555ea5c78ebc">
+		<Name>САЙТ_АльгоФармДГ</Name>
+		<Code>САЙТ_Альго-Фарм ДГ</Code>
+		<Description/>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="dedac1a8-8353-470a-95f2-319d898ac2d4">
+		<Name>ТорговыйЗал</Name>
+		<Code>ТорговыйЗал</Code>
+		<Description/>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

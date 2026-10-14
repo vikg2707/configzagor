@@ -1,0 +1,719 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="СписокСоздатьНовуюНакладную" id="37">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.СоздатьНовуюНакладную</CommandName>
+				<ExtendedTooltip name="СписокСоздатьНовуюНакладнуюРасширеннаяПодсказка" id="38"/>
+			</Button>
+			<Button name="ФормаОтключитьОтборПоСкладу" id="39">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОтключитьОтборПоСкладу</CommandName>
+				<ExtendedTooltip name="ФормаОтключитьОтборПоСкладуРасширеннаяПодсказка" id="40"/>
+			</Button>
+			<Button name="ФормаПоказатьПисьма" id="137">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ПоказатьПисьма</CommandName>
+				<ExtendedTooltip name="ФормаПоказатьПисьмаРасширеннаяПодсказка" id="138"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Група користувацьких настройок</v8:content>
+				</v8:item>
+			</Title>
+			<VerticalStretch>false</VerticalStretch>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="СписокКомпоновщикНастроекПользовательскиеНастройкиРасширеннаяПодсказка" id="2"/>
+		</UsualGroup>
+		<UsualGroup name="Группа1" id="48">
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="49"/>
+			<ChildItems>
+				<Table name="Список" id="3">
+					<Representation>List</Representation>
+					<CommandBarLocation>None</CommandBarLocation>
+					<DefaultItem>true</DefaultItem>
+					<UseAlternationRowColor>true</UseAlternationRowColor>
+					<InitialTreeView>ExpandTopLevel</InitialTreeView>
+					<EnableStartDrag>true</EnableStartDrag>
+					<DataPath>Список</DataPath>
+					<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
+					<AutoRefresh>false</AutoRefresh>
+					<AutoRefreshPeriod>60</AutoRefreshPeriod>
+					<Period>
+						<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+						<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+						<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+					</Period>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<RestoreCurrentRow>false</RestoreCurrentRow>
+					<TopLevelParent xsi:nil="true"/>
+					<ShowRoot>true</ShowRoot>
+					<AllowRootChoice>false</AllowRootChoice>
+					<UpdateOnDataChange>Auto</UpdateOnDataChange>
+					<UserSettingsGroup>СписокКомпоновщикНастроекПользовательскиеНастройки</UserSettingsGroup>
+					<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+					<ContextMenu name="СписокКонтекстноеМеню" id="4"/>
+					<AutoCommandBar name="СписокКоманднаяПанель" id="5">
+						<Autofill>false</Autofill>
+					</AutoCommandBar>
+					<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="6"/>
+					<SearchStringAddition name="СписокСтрокаПоиска" id="7">
+						<AdditionSource>
+							<Item>Список</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="8"/>
+						<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="9"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="СписокСостояниеПросмотра" id="10">
+						<AdditionSource>
+							<Item>Список</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="11"/>
+						<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="12"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="СписокУправлениеПоиском" id="13">
+						<AdditionSource>
+							<Item>Список</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="14"/>
+						<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="15"/>
+					</SearchControlAddition>
+					<Events>
+						<Event name="Selection">СписокВыбор</Event>
+					</Events>
+					<ChildItems>
+						<LabelField name="ФайлЗагрузки" id="16">
+							<DataPath>Список.ФайлЗагрузки</DataPath>
+							<DefaultItem>true</DefaultItem>
+							<ContextMenu name="ФайлЗагрузкиКонтекстноеМеню" id="17"/>
+							<ExtendedTooltip name="ФайлЗагрузкиРасширеннаяПодсказка" id="18"/>
+						</LabelField>
+						<LabelField name="Поступление" id="19">
+							<DataPath>Список.Поступление</DataPath>
+							<DefaultItem>true</DefaultItem>
+							<TitleTextColor>style:FieldSelectionBackColor</TitleTextColor>
+							<TextColor>style:FieldSelectionBackColor</TextColor>
+							<Font ref="style:NormalTextFont" bold="false" italic="false" underline="true" strikeout="false" kind="StyleItem"/>
+							<ContextMenu name="ПоступлениеКонтекстноеМеню" id="20"/>
+							<ExtendedTooltip name="ПоступлениеРасширеннаяПодсказка" id="21"/>
+						</LabelField>
+						<LabelField name="Номер" id="22">
+							<DataPath>Список.Номер</DataPath>
+							<DefaultItem>true</DefaultItem>
+							<ContextMenu name="НомерКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="24"/>
+						</LabelField>
+						<LabelField name="Контрагент" id="25">
+							<DataPath>Список.Контрагент</DataPath>
+							<DefaultItem>true</DefaultItem>
+							<ContextMenu name="КонтрагентКонтекстноеМеню" id="26"/>
+							<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="27"/>
+						</LabelField>
+						<LabelField name="Аптека" id="28">
+							<DataPath>Список.Аптека</DataPath>
+							<DefaultItem>true</DefaultItem>
+							<ContextMenu name="АптекаКонтекстноеМеню" id="29"/>
+							<ExtendedTooltip name="АптекаРасширеннаяПодсказка" id="30"/>
+						</LabelField>
+						<LabelField name="АптекаСтрока" id="31">
+							<DataPath>Список.АптекаСтрока</DataPath>
+							<DefaultItem>true</DefaultItem>
+							<ContextMenu name="АптекаСтрокаКонтекстноеМеню" id="32"/>
+							<ExtendedTooltip name="АптекаСтрокаРасширеннаяПодсказка" id="33"/>
+						</LabelField>
+						<LabelField name="КонтрагентЕДРПО" id="34">
+							<DataPath>Список.КонтрагентЕДРПО</DataPath>
+							<DefaultItem>true</DefaultItem>
+							<ContextMenu name="КонтрагентЕДРПОКонтекстноеМеню" id="35"/>
+							<ExtendedTooltip name="КонтрагентЕДРПОРасширеннаяПодсказка" id="36"/>
+						</LabelField>
+					</ChildItems>
+				</Table>
+				<UsualGroup name="Группа2" id="50">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Письма</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Листи</v8:content>
+						</v8:item>
+					</Title>
+					<Behavior>Collapsible</Behavior>
+					<Collapsed>true</Collapsed>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="51"/>
+					<ChildItems>
+						<Button name="ПисьмаЗагрузитьПовторно" id="139">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ЗагрузитьПовторно</CommandName>
+							<ExtendedTooltip name="ПисьмаЗагрузитьПовторноРасширеннаяПодсказка" id="140"/>
+						</Button>
+						<Table name="Письма" id="52">
+							<ChangeRowSet>false</ChangeRowSet>
+							<ChangeRowOrder>false</ChangeRowOrder>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<EnableStartDrag>true</EnableStartDrag>
+							<DataPath>Письма</DataPath>
+							<RowPictureDataPath>Письма.DefaultPicture</RowPictureDataPath>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="ПисьмаКонтекстноеМеню" id="53"/>
+							<AutoCommandBar name="ПисьмаКоманднаяПанель" id="54">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ПисьмаРасширеннаяПодсказка" id="55"/>
+							<SearchStringAddition name="ПисьмаСтрокаПоиска" id="56">
+								<AdditionSource>
+									<Item>Письма</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПисьмаСтрокаПоискаКонтекстноеМеню" id="57"/>
+								<ExtendedTooltip name="ПисьмаСтрокаПоискаРасширеннаяПодсказка" id="58"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ПисьмаСостояниеПросмотра" id="59">
+								<AdditionSource>
+									<Item>Письма</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПисьмаСостояниеПросмотраКонтекстноеМеню" id="60"/>
+								<ExtendedTooltip name="ПисьмаСостояниеПросмотраРасширеннаяПодсказка" id="61"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ПисьмаУправлениеПоиском" id="62">
+								<AdditionSource>
+									<Item>Письма</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ПисьмаУправлениеПоискомКонтекстноеМеню" id="63"/>
+								<ExtendedTooltip name="ПисьмаУправлениеПоискомРасширеннаяПодсказка" id="64"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="Selection">ПисьмаВыбор</Event>
+							</Events>
+							<ChildItems>
+								<CheckBoxField name="ПисьмаЕстьВложения" id="80">
+									<DataPath>Письма.ЕстьВложения</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content> </v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content> </v8:content>
+										</v8:item>
+									</Title>
+									<HeaderPicture>
+										<xr:Ref>CommonPicture.СохранитьФайлКак</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</HeaderPicture>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПисьмаЕстьВложенияКонтекстноеМеню" id="81"/>
+									<ExtendedTooltip name="ПисьмаЕстьВложенияРасширеннаяПодсказка" id="82"/>
+								</CheckBoxField>
+								<LabelField name="ПисьмаОтправительАдрес" id="101">
+									<DataPath>Письма.ОтправительАдрес</DataPath>
+									<Width>10</Width>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<MaxWidth>20</MaxWidth>
+									<ContextMenu name="ПисьмаОтправительАдресКонтекстноеМеню" id="102"/>
+									<ExtendedTooltip name="ПисьмаОтправительАдресРасширеннаяПодсказка" id="103"/>
+								</LabelField>
+								<LabelField name="ПисьмаТема" id="134">
+									<DataPath>Письма.Тема</DataPath>
+									<Width>10</Width>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<MaxWidth>10</MaxWidth>
+									<ContextMenu name="ПисьмаТемаКонтекстноеМеню" id="135"/>
+									<ExtendedTooltip name="ПисьмаТемаРасширеннаяПодсказка" id="136"/>
+								</LabelField>
+								<LabelField name="ПисьмаИмяФайла" id="144">
+									<DataPath>Письма.ИмяФайла</DataPath>
+									<Width>10</Width>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<MaxWidth>10</MaxWidth>
+									<ContextMenu name="ПисьмаИмяФайлаКонтекстноеМеню" id="145"/>
+									<ExtendedTooltip name="ПисьмаИмяФайлаРасширеннаяПодсказка" id="146"/>
+								</LabelField>
+								<LabelField name="ПисьмаПоступление" id="150">
+									<DataPath>Письма.Поступление</DataPath>
+									<TextColor>style:FieldSelectionBackColor</TextColor>
+									<Font ref="style:NormalTextFont" bold="false" italic="false" underline="true" strikeout="false" kind="StyleItem"/>
+									<ContextMenu name="ПисьмаПоступлениеКонтекстноеМеню" id="151"/>
+									<ExtendedTooltip name="ПисьмаПоступлениеРасширеннаяПодсказка" id="152"/>
+								</LabelField>
+								<LabelField name="ПисьмаТекст" id="128">
+									<DataPath>Письма.Текст</DataPath>
+									<ContextMenu name="ПисьмаТекстКонтекстноеМеню" id="129"/>
+									<ExtendedTooltip name="ПисьмаТекстРасширеннаяПодсказка" id="130"/>
+								</LabelField>
+								<LabelField name="ПисьмаДата" id="65">
+									<DataPath>Письма.Date</DataPath>
+									<ContextMenu name="ПисьмаДатаКонтекстноеМеню" id="66"/>
+									<ExtendedTooltip name="ПисьмаДатаРасширеннаяПодсказка" id="67"/>
+								</LabelField>
+								<LabelField name="ПисьмаФайлЗагрузки" id="141">
+									<DataPath>Письма.ФайлЗагрузки</DataPath>
+									<Visible>false</Visible>
+									<ContextMenu name="ПисьмаФайлЗагрузкиКонтекстноеМеню" id="142"/>
+									<ExtendedTooltip name="ПисьмаФайлЗагрузкиРасширеннаяПодсказка" id="143"/>
+								</LabelField>
+								<CheckBoxField name="ПисьмаНетФайла" id="147">
+									<DataPath>Письма.НетФайла</DataPath>
+									<Visible>false</Visible>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПисьмаНетФайлаКонтекстноеМеню" id="148"/>
+									<ExtendedTooltip name="ПисьмаНетФайлаРасширеннаяПодсказка" id="149"/>
+								</CheckBoxField>
+								<LabelField name="ПисьмаДатаПолучения" id="77">
+									<DataPath>Письма.ДатаПолучения</DataPath>
+									<ContextMenu name="ПисьмаДатаПолученияКонтекстноеМеню" id="78"/>
+									<ExtendedTooltip name="ПисьмаДатаПолученияРасширеннаяПодсказка" id="79"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ЧтениеДанныхФайл" id="41">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Чтение данных</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Чтение данных файл</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Чтение данных</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Чтение данных файл</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ЧтениеДанныхФайлРасширеннаяПодсказка" id="42"/>
+			<ChildItems>
+				<InputField name="ПутьКФайлу" id="43">
+					<DataPath>ПутьКФайлу</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ChoiceButton>true</ChoiceButton>
+					<ClearButton>true</ClearButton>
+					<TextEdit>false</TextEdit>
+					<ContextMenu name="ПутьКФайлуКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="ПутьКФайлуРасширеннаяПодсказка" id="45"/>
+					<Events>
+						<Event name="StartChoice">ПутьКФайлуНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<Button name="Загрузить" id="46">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.Загрузить</CommandName>
+					<ExtendedTooltip name="ЗагрузитьРасширеннаяПодсказка" id="47"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<UseAlways>
+				<Field>Список.Контрагент</Field>
+				<Field>Список.Поступление</Field>
+				<Field>Список.ФайлЗагрузки</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>InformationRegister.ЗагруженныеНакладные</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ОбработкаЗагрузкиПоступления" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обработка загрузки поступления</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Обробка завантаження надходження</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ДополнительныеОтчетыИОбработки</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СкладПроверки" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Склад проверки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПутьКФайлу" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Путь к файлу</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Шлях до файлу</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Письма" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Письма</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<UseAlways>
+				<Field>Письма.ИмяФайла</Field>
+				<Field>Письма.Поступление</Field>
+				<Field>Письма.ФайлЗагрузки</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	ДокументЭлектронноеПисьмоВходящее.Ссылка,
+	ДокументЭлектронноеПисьмоВходящее.Номер,
+	ДокументЭлектронноеПисьмоВходящее.Дата,
+	ДокументЭлектронноеПисьмоВходящее.Важность,
+	ДокументЭлектронноеПисьмоВходящее.ДатаПолучения,
+	ДокументЭлектронноеПисьмоВходящее.ЕстьВложения,
+	ДокументЭлектронноеПисьмоВходящее.ОтправительАдрес,
+	ДокументЭлектронноеПисьмоВходящее.ОтправительПредставление,
+	ДокументЭлектронноеПисьмоВходящее.Размер,
+	ДокументЭлектронноеПисьмоВходящее.Текст,
+	ДокументЭлектронноеПисьмоВходящее.Тема,
+	ДокументЭлектронноеПисьмоВходящее.УчетнаяЗапись,
+	ДокументЭлектронноеПисьмоВходящее.Комментарий,
+	Файлы.Ссылка ЕСТЬ NULL КАК НетФайла,
+	ЕСТЬNULL(Файлы.Ссылка, "") КАК ИмяФайла,
+	ЕСТЬNULL(Поступления.Ссылка, ЗНАЧЕНИЕ(Документ.ПоступлениеТоваровУслуг.ПустаяСсылка)) КАК Поступление,
+	Файлы.Ссылка КАК ФайлЗагрузки
+ИЗ
+	Документ.ЭлектронноеПисьмоВходящее КАК ДокументЭлектронноеПисьмоВходящее
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			ЭлектронноеПисьмоВходящееПрисоединенныеФайлы.ВладелецФайла КАК ВладелецФайла,
+			МАКСИМУМ(ЭлектронноеПисьмоВходящееПрисоединенныеФайлы.Ссылка) КАК Ссылка
+		ИЗ
+			Справочник.ЭлектронноеПисьмоВходящееПрисоединенныеФайлы КАК ЭлектронноеПисьмоВходящееПрисоединенныеФайлы
+		ГДЕ
+			ЭлектронноеПисьмоВходящееПрисоединенныеФайлы.Расширение В ("MMO", "xanr")
+		
+		СГРУППИРОВАТЬ ПО
+			ЭлектронноеПисьмоВходящееПрисоединенныеФайлы.ВладелецФайла) КАК Файлы
+			ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+				МАКСИМУМ(ПоступлениеТоваровУслуг.Ссылка) КАК Ссылка,
+				ПоступлениеТоваровУслуг.СсылкаНаФайлЗагрузки КАК ФайлЗагрузки
+			ИЗ
+				Документ.ПоступлениеТоваровУслуг КАК ПоступлениеТоваровУслуг
+			ГДЕ
+				ПоступлениеТоваровУслуг.СсылкаНаФайлЗагрузки &lt;&gt; ЗНАЧЕНИЕ(Справочник.ЭлектронноеПисьмоВходящееПрисоединенныеФайлы.ПустаяСсылка)
+			
+			СГРУППИРОВАТЬ ПО
+				ПоступлениеТоваровУслуг.СсылкаНаФайлЗагрузки) КАК Поступления
+			ПО Файлы.Ссылка = Поступления.ФайлЗагрузки
+		ПО ДокументЭлектронноеПисьмоВходящее.Ссылка = Файлы.ВладелецФайла</QueryText>
+				<MainTable>Document.ЭлектронноеПисьмоВходящее</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ПисьмаЕстьВложения</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПисьмаОтправительАдрес</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПисьмаТема</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПисьмаИмяФайла</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПисьмаТекст</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПисьмаДата</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПисьмаДатаПолучения</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Письма.НетФайла</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветТекста</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">style:НепринятаяВерсия</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Шрифт</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Font" ref="sys:DefaultGUIFont" bold="false" italic="true" underline="false" strikeout="false" kind="WindowsFont"/>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ПисьмаЕстьВложения</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПисьмаОтправительАдрес</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПисьмаТема</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПисьмаИмяФайла</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПисьмаТекст</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПисьмаДата</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПисьмаДатаПолучения</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Письма.Поступление</dcsset:left>
+						<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветТекста</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">style:МоиВариантыОтчетовЦвет</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:use>false</dcscor:use>
+						<dcscor:parameter>Шрифт</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Font" ref="sys:DefaultGUIFont" bold="false" italic="true" underline="false" strikeout="false" kind="WindowsFont"/>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Commands>
+		<Command name="СоздатьНовуюНакладную" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать новую накладную</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Створити нову накладну</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Создать новую накладную</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Document</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>СоздатьНовуюНакладную</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="ОтключитьОтборПоСкладу" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отключить отбор по складу</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Вимкнути відбір по складу</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Отключить отбор по складу</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтключитьОтборПоСкладу</Action>
+		</Command>
+		<Command name="Загрузить" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Завантажити</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Загрузить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Загрузить</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПоказатьПисьма" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать письма</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Показати листи</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Показать письма</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПоказатьПисьма</Action>
+		</Command>
+		<Command name="ЗагрузитьПовторно" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить повторно</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Завантажити повторно</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить повторно данные из файла</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Завантажити повторно дані з файлу</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Refresh</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ЗагрузитьПовторно</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+	</Commands>
+</Form>

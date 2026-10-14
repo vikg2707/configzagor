@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.16">
+	<Item id="4453c4bd-f221-477e-bb75-88beb0b3cef8">
+		<Name>Liki24</Name>
+		<Code/>
+		<Description>Liki24</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="fa1a313e-8dc7-4559-9e0b-678ab826f556">
+		<Name>Liki24_Online</Name>
+		<Code/>
+		<Description>Liki24 (online)</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="14471127-1327-4def-aea6-330405450228">
+		<Name>Liki24_Delivery</Name>
+		<Code/>
+		<Description>Liki24 (доставка)</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="0b6a199b-70d9-4494-bda1-32b6f237f9aa">
+		<Name>Liki24_Urgent</Name>
+		<Code/>
+		<Description>Liki24 (Ургент)</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="368257db-8672-42a6-b2a0-6bad8212bada">
+		<Name>Tabletki_ua</Name>
+		<Code/>
+		<Description>Tabletki.ua</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="bc3bfe53-d458-41b6-97b4-20158b220408">
+		<Name>Tabletki_ua_Delivery</Name>
+		<Code/>
+		<Description>Tabletki.ua (доставка)</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="f2010f40-65a9-4bce-bece-2b81d4ca1835">
+		<Name>Аптека1</Name>
+		<Code/>
+		<Description>Аптека1</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="c26c4e06-4e9f-4e3d-afd8-7349cbafbc31">
+		<Name>СайтLikiE</Name>
+		<Code/>
+		<Description>Сайт liki E</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

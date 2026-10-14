@@ -1,0 +1,611 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Период</dataPath>
+			<field>Период</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Період</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:periodNumber>2</dcscom:periodNumber>
+				<dcscom:periodType>Main</dcscom:periodType>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СуммаОплатаРеализация</dataPath>
+			<field>СуммаОплатаРеализация</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма РИ (оплата, затем реализация)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Сума РІ (оплата, потім реалізація)</v8:content>
+				</v8:item>
+			</title>
+			<valueType>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</valueType>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Организация</dataPath>
+			<field>Организация</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Организация</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Організація</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СуммаРеализацияОплата</dataPath>
+			<field>СуммаРеализацияОплата</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма РИ (реализация, затем оплата)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Сума РІ (реалізація, потім оплата)</v8:content>
+				</v8:item>
+			</title>
+			<valueType>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</valueType>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>АналитикаУчетаПоПартнерам</dataPath>
+			<field>АналитикаУчетаПоПартнерам</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Аналитика учета по партнерам</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Аналітика обліку за партнерами</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Регистратор</dataPath>
+			<field>Регистратор</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Регистратор</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Реєстратор</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:periodNumber>1</dcscom:periodNumber>
+				<dcscom:periodType>Main</dcscom:periodType>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>РасчетныйДокумент</dataPath>
+			<field>РасчетныйДокумент</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расчетный документ</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Розрахунковий документ</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДокументРеализации</dataPath>
+			<field>ДокументРеализации</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документ реализации</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Документ реалізації</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Долг</dataPath>
+			<field>Долг</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Долг</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Борг</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Предоплата</dataPath>
+			<field>Предоплата</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Предоплата</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Передоплата</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Валюта</dataPath>
+			<field>Валюта</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Валюта</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Валюта</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Себестоимость</dataPath>
+			<field>Себестоимость</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Себестоимость</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Собівартість</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Доход</dataPath>
+			<field>Доход</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Доход</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Дохід</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	СтатусыПлательщиковЕдиногоНалога.Период,
+	СтатусыПлательщиковЕдиногоНалога.ПлательщикЕН,
+	СтатусыПлательщиковЕдиногоНалога.Организация
+ПОМЕСТИТЬ ИсторияЕН
+ИЗ
+	РегистрСведений.СтатусыПлательщиковЕдиногоНалога КАК СтатусыПлательщиковЕдиногоНалога
+ГДЕ
+	СтатусыПлательщиковЕдиногоНалога.Период &lt; &amp;КонДата
+	И СтатусыПлательщиковЕдиногоНалога.Организация &lt;&gt; ЗНАЧЕНИЕ(Справочник.Организации.УправленческаяОрганизация)
+{ГДЕ
+	СтатусыПлательщиковЕдиногоНалога.Организация.*}
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ИсторияЕН.Период КАК НачалоПериода,
+	МИНИМУМ(ВЫБОР
+			КОГДА ИсторияЕН1.Период ЕСТЬ NULL
+				ТОГДА &amp;КонДата
+			ИНАЧЕ ДОБАВИТЬКДАТЕ(ИсторияЕН1.Период, СЕКУНДА, -1)
+		КОНЕЦ) КАК КонецПериода,
+	ИсторияЕН.Организация
+ПОМЕСТИТЬ ПериодыЕН
+ИЗ
+	ИсторияЕН КАК ИсторияЕН
+		ЛЕВОЕ СОЕДИНЕНИЕ ИсторияЕН КАК ИсторияЕН1
+		ПО ИсторияЕН.Период &lt; ИсторияЕН1.Период
+			И ИсторияЕН.Организация = ИсторияЕН1.Организация
+ГДЕ
+	ИсторияЕН.ПлательщикЕН
+
+СГРУППИРОВАТЬ ПО
+	ИсторияЕН.Период,
+	ИсторияЕН.Организация
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	СУММА(РасчетыСКлиентамиПоДокументам.Долг) КАК Долг,
+	СУММА(РасчетыСКлиентамиПоДокументам.Предоплата) КАК Предоплата,
+	РасчетыСКлиентамиПоДокументам.Валюта,
+	РасчетыСКлиентамиПоДокументам.Регистратор,
+	РасчетыСКлиентамиПоДокументам.РасчетныйДокумент,
+	ВЫБОР
+		КОГДА РасчетыСКлиентамиПоДокументам.Долг &lt;&gt; 0
+			ТОГДА РасчетыСКлиентамиПоДокументам.РасчетныйДокумент
+		ИНАЧЕ РасчетыСКлиентамиПоДокументам.Регистратор
+	КОНЕЦ КАК ДокументРеализации,
+	РасчетыСКлиентамиПоДокументам.АналитикаУчетаПоПартнерам.Организация КАК Организация,
+	РасчетыСКлиентамиПоДокументам.Период,
+	РасчетыСКлиентамиПоДокументам.АналитикаУчетаПоПартнерам
+ПОМЕСТИТЬ ВторыеСобытия
+ИЗ
+	РегистрНакопления.РасчетыСКлиентамиПоДокументам КАК РасчетыСКлиентамиПоДокументам
+		ЛЕВОЕ СОЕДИНЕНИЕ ПериодыЕН КАК ПериодыЕН
+		ПО (РасчетыСКлиентамиПоДокументам.Период МЕЖДУ ПериодыЕН.НачалоПериода И ПериодыЕН.КонецПериода)
+			И РасчетыСКлиентамиПоДокументам.АналитикаУчетаПоПартнерам.Организация = ПериодыЕН.Организация
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ ПериодыЕН КАК ПериодыЕН1
+		ПО (РасчетыСКлиентамиПоДокументам.РасчетныйДокумент.Дата МЕЖДУ ПериодыЕН1.НачалоПериода И ПериодыЕН1.КонецПериода)
+			И РасчетыСКлиентамиПоДокументам.АналитикаУчетаПоПартнерам.Организация = ПериодыЕН1.Организация
+ГДЕ
+	РасчетыСКлиентамиПоДокументам.Период МЕЖДУ &amp;НачДата И &amp;КонДата
+	И РасчетыСКлиентамиПоДокументам.ХозяйственнаяОперация В(&amp;ХозяйственныеОперации)
+	И (РасчетыСКлиентамиПоДокументам.Предоплата &gt; 0
+				И РасчетыСКлиентамиПоДокументам.ВидДвижения = ЗНАЧЕНИЕ(ВидДвиженияНакопления.Приход)
+			ИЛИ РасчетыСКлиентамиПоДокументам.Долг &gt; 0
+				И РасчетыСКлиентамиПоДокументам.ВидДвижения = ЗНАЧЕНИЕ(ВидДвиженияНакопления.Расход))
+	И ПериодыЕН.НачалоПериода ЕСТЬ NULL
+{ГДЕ
+	РасчетыСКлиентамиПоДокументам.АналитикаУчетаПоПартнерам.Организация.* КАК Организация,
+	РасчетыСКлиентамиПоДокументам.АналитикаУчетаПоПартнерам.*}
+
+СГРУППИРОВАТЬ ПО
+	РасчетыСКлиентамиПоДокументам.Регистратор,
+	РасчетыСКлиентамиПоДокументам.РасчетныйДокумент,
+	РасчетыСКлиентамиПоДокументам.Валюта,
+	ВЫБОР
+		КОГДА РасчетыСКлиентамиПоДокументам.Долг &lt;&gt; 0
+			ТОГДА РасчетыСКлиентамиПоДокументам.РасчетныйДокумент
+		ИНАЧЕ РасчетыСКлиентамиПоДокументам.Регистратор
+	КОНЕЦ,
+	РасчетыСКлиентамиПоДокументам.АналитикаУчетаПоПартнерам.Организация,
+	РасчетыСКлиентамиПоДокументам.Период,
+	РасчетыСКлиентамиПоДокументам.АналитикаУчетаПоПартнерам
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗЛИЧНЫЕ
+	ВторыеСобытия.ДокументРеализации,
+	ВторыеСобытия.Организация
+ПОМЕСТИТЬ ДокументыРеализации
+ИЗ
+	ВторыеСобытия КАК ВторыеСобытия
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВыручкаИСебестоимостьПродаж.Регистратор,
+	СУММА(ВыручкаИСебестоимостьПродаж.СебестоимостьРегл) КАК Себестоимость,
+	СУММА(ВыручкаИСебестоимостьПродаж.СуммаВыручкиРегл) КАК Доход,
+	СУММА(ВыручкаИСебестоимостьПродаж.СуммаВВалютеВзаиморасчетов) КАК Сумма,
+	ВыручкаИСебестоимостьПродаж.ВалютаВзаиморасчетов КАК Валюта,
+	ДокументыРеализации.Организация
+ПОМЕСТИТЬ ФинансовыеПоказатели
+ИЗ
+	РегистрНакопления.ВыручкаИСебестоимостьПродаж КАК ВыручкаИСебестоимостьПродаж
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ ДокументыРеализации КАК ДокументыРеализации
+		ПО ВыручкаИСебестоимостьПродаж.Регистратор = ДокументыРеализации.ДокументРеализации
+			И ВыручкаИСебестоимостьПродаж.АналитикаУчетаПоПартнерам.Организация = ДокументыРеализации.Организация
+
+СГРУППИРОВАТЬ ПО
+	ВыручкаИСебестоимостьПродаж.Регистратор,
+	ВыручкаИСебестоимостьПродаж.ВалютаВзаиморасчетов,
+	ДокументыРеализации.Организация
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВЫБОР
+		КОГДА ФинансовыеПоказатели.Сумма = 0
+			ТОГДА 0
+		ИНАЧЕ (ФинансовыеПоказатели.Доход - ФинансовыеПоказатели.Себестоимость) * ВторыеСобытия.Долг / ФинансовыеПоказатели.Сумма
+	КОНЕЦ КАК СуммаРеализацияОплата,
+	ВЫБОР
+		КОГДА ФинансовыеПоказатели.Сумма = 0
+			ТОГДА 0
+		ИНАЧЕ (ФинансовыеПоказатели.Доход - ФинансовыеПоказатели.Себестоимость) * ВторыеСобытия.Предоплата / ФинансовыеПоказатели.Сумма
+	КОНЕЦ КАК СуммаОплатаРеализация,
+	ВторыеСобытия.Регистратор КАК Регистратор,
+	ВторыеСобытия.РасчетныйДокумент КАК РасчетныйДокумент,
+	ВторыеСобытия.ДокументРеализации КАК ДокументРеализации,
+	ВторыеСобытия.Долг КАК Долг,
+	ВторыеСобытия.Предоплата КАК Предоплата,
+	ВторыеСобытия.Валюта КАК Валюта,
+	ВторыеСобытия.Период КАК Период,
+	ВторыеСобытия.Организация КАК Организация,
+	ВторыеСобытия.АналитикаУчетаПоПартнерам КАК АналитикаУчетаПоПартнерам,
+	ФинансовыеПоказатели.Себестоимость КАК Себестоимость,
+	ФинансовыеПоказатели.Доход КАК Доход
+{ВЫБРАТЬ
+	СуммаРеализацияОплата,
+	СуммаОплатаРеализация,
+	Регистратор.*,
+	РасчетныйДокумент.*,
+	ДокументРеализации.*,
+	Валюта.*,
+	Долг,
+	Предоплата,
+	Период,
+	Организация.*,
+	АналитикаУчетаПоПартнерам.*,
+	Себестоимость,
+	Доход}
+ИЗ
+	ВторыеСобытия КАК ВторыеСобытия
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ ФинансовыеПоказатели КАК ФинансовыеПоказатели
+		ПО ВторыеСобытия.ДокументРеализации = ФинансовыеПоказатели.Регистратор
+			И ВторыеСобытия.Валюта = ФинансовыеПоказатели.Валюта
+			И ВторыеСобытия.Организация = ФинансовыеПоказатели.Организация
+{ГДЕ
+	(ВЫБОР
+			КОГДА ФинансовыеПоказатели.Сумма = 0
+				ТОГДА 0
+			ИНАЧЕ (ФинансовыеПоказатели.Доход - ФинансовыеПоказатели.Себестоимость) * ВторыеСобытия.Долг / ФинансовыеПоказатели.Сумма
+		КОНЕЦ) КАК СуммаРеализацияОплата,
+	(ВЫБОР
+			КОГДА ФинансовыеПоказатели.Сумма = 0
+				ТОГДА 0
+			ИНАЧЕ (ФинансовыеПоказатели.Доход - ФинансовыеПоказатели.Себестоимость) * ВторыеСобытия.Предоплата / ФинансовыеПоказатели.Сумма
+		КОНЕЦ) КАК СуммаРеализацияОплата,
+	ВторыеСобытия.Регистратор.*,
+	ВторыеСобытия.РасчетныйДокумент.*,
+	ВторыеСобытия.ДокументРеализации.*,
+	ВторыеСобытия.Валюта.*,
+	ВторыеСобытия.Долг,
+	ВторыеСобытия.Предоплата,
+	ВторыеСобытия.Период,
+	ВторыеСобытия.Организация.*,
+	ВторыеСобытия.АналитикаУчетаПоПартнерам.*,
+	ФинансовыеПоказатели.Себестоимость,
+	ФинансовыеПоказатели.Доход}</query>
+		<autoFillFields>false</autoFillFields>
+	</dataSet>
+	<totalField>
+		<dataPath>СуммаОплатаРеализация</dataPath>
+		<expression>Сумма(СуммаОплатаРеализация)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>СуммаРеализацияОплата</dataPath>
+		<expression>Сумма(СуммаРеализацияОплата)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>Долг</dataPath>
+		<expression>Сумма(Долг)</expression>
+		<group>Валюта</group>
+	</totalField>
+	<totalField>
+		<dataPath>Предоплата</dataPath>
+		<expression>Сумма(Предоплата)</expression>
+		<group>Валюта</group>
+	</totalField>
+	<totalField>
+		<dataPath>Себестоимость</dataPath>
+		<expression>Сумма(Себестоимость)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>Доход</dataPath>
+		<expression>Сумма(Доход)</expression>
+	</totalField>
+	<parameter>
+		<name>Период</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период</v8:content>
+			</v8:item>
+			<v8:item>
+				<v8:lang>uk</v8:lang>
+				<v8:content>Період</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>v8:StandardPeriod</v8:Type>
+		</valueType>
+		<value xsi:type="v8:StandardPeriod">
+			<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+			<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+			<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+		</value>
+		<useRestriction>false</useRestriction>
+		<denyIncompleteValues>true</denyIncompleteValues>
+	</parameter>
+	<parameter>
+		<name>НачДата</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Нач дата</v8:content>
+			</v8:item>
+			<v8:item>
+				<v8:lang>uk</v8:lang>
+				<v8:content>Поч дата</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;Период.ДатаНачала</expression>
+	</parameter>
+	<parameter>
+		<name>КонДата</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Кон дата</v8:content>
+			</v8:item>
+			<v8:item>
+				<v8:lang>uk</v8:lang>
+				<v8:content>Кін дата</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;Период.ДатаОкончания</expression>
+	</parameter>
+	<parameter>
+		<name>ХозяйственныеОперации</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Хозяйственные операции</v8:content>
+			</v8:item>
+			<v8:item>
+				<v8:lang>uk</v8:lang>
+				<v8:content>Господарські операції</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:EnumRef.ХозяйственныеОперации</v8:Type>
+		</valueType>
+		<value xsi:type="dcscor:DesignTimeValue">Перечисление.ХозяйственныеОперации.РеализацияКлиенту</value>
+		<value xsi:type="dcscor:DesignTimeValue">Перечисление.ХозяйственныеОперации.РеализацияТоваровВДругуюОрганизацию</value>
+		<value xsi:type="dcscor:DesignTimeValue">Перечисление.ХозяйственныеОперации.ОтчетКомиссионера</value>
+		<value xsi:type="dcscor:DesignTimeValue">Перечисление.ХозяйственныеОперации.ОтчетКомиссионераОСписании</value>
+		<value xsi:type="dcscor:DesignTimeValue">Перечисление.ХозяйственныеОперации.ПоступлениеОплатыОтКлиента</value>
+		<useRestriction>true</useRestriction>
+		<valueListAllowed>true</valueListAllowed>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>РасчетНалоговыхРазницПриПереходеСЕН</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Расчет налоговых разниц при переходе с ЕН</v8:content>
+			</v8:item>
+			<v8:item>
+				<v8:lang>uk</v8:lang>
+				<v8:content>Розрахунок податкових різниць під час переходу з ЄП</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Предоплата</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Долг</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Доход</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Себестоимость</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СуммаОплатаРеализация</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СуммаРеализацияОплата</dcsset:field>
+				</dcsset:item>
+				<dcsset:viewMode>Normal</dcsset:viewMode>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:userSettingID>3e9e9c5c-cb12-451f-95e2-19f3bb2a0a0c</dcsset:userSettingID>
+			</dcsset:filter>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Период</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardPeriod">
+						<v8:variant xsi:type="v8:StandardPeriodVariant">LastMonth</v8:variant>
+					</dcscor:value>
+					<dcsset:userSettingID>38efb982-ad21-4f60-9926-5dac3dda82d0</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:order>
+				<dcsset:viewMode>Normal</dcsset:viewMode>
+			</dcsset:order>
+			<dcsset:conditionalAppearance>
+				<dcsset:viewMode>Normal</dcsset:viewMode>
+			</dcsset:conditionalAppearance>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>Организация</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>Период</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>Регистратор</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>АналитикаУчетаПоПартнерам</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>РасчетныйДокумент</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>Валюта</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+				</dcsset:item>
+			</dcsset:item>
+			<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

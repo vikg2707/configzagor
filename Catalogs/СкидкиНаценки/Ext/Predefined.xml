@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.16">
+	<Item id="677b3d59-ced9-45ca-8c65-fc878d0097ca">
+		<Name>КорневаяГруппа</Name>
+		<Code/>
+		<Description/>
+		<IsFolder>true</IsFolder>
+	</Item>
+	<Item id="58592f8c-3d19-460e-9f25-fbbc398d6fa6">
+		<Name>ARX</Name>
+		<Code/>
+		<Description>ARX</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="a64d37f1-c61a-4303-86f4-c26af9eb9c9f">
+		<Name>Uniqa</Name>
+		<Code/>
+		<Description>Uniqa</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="bff4037b-a7db-44ac-94e7-826dcae1733a">
+		<Name>ЛикиДляУкраины</Name>
+		<Code/>
+		<Description>Лики для украины</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="d11c7967-7cd3-48d5-bdae-11d069fd322c">
+		<Name>Медикарт</Name>
+		<Code/>
+		<Description>Медикарт</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="16afc02c-6a45-469f-a1d8-d3e38cae3be2">
+		<Name>СоциальнаяПрограмма</Name>
+		<Code/>
+		<Description>Социальная программа</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

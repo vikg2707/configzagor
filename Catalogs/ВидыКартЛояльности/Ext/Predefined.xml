@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.16">
+	<Item id="8f49da6e-772d-441b-a05a-ef0311611bb9">
+		<Name>Медикарт</Name>
+		<Code/>
+		<Description>Медикарт</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="16e36bc0-6ec5-4976-a1d4-92c33bed9935">
+		<Name>Файзер</Name>
+		<Code/>
+		<Description>Файзер</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

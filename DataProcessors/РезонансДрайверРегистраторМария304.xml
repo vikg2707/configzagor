@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<DataProcessor uuid="e3b7b2b3-4947-438c-b56b-28da860c88db">
+		<InternalInfo>
+			<xr:GeneratedType name="DataProcessorObject.РезонансДрайверРегистраторМария304" category="Object">
+				<xr:TypeId>3a0288d9-3b0e-4ac6-bd7b-84e72ce9cf9b</xr:TypeId>
+				<xr:ValueId>fc4c3aa5-f62f-4eb1-ae4f-61f2ce939439</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DataProcessorManager.РезонансДрайверРегистраторМария304" category="Manager">
+				<xr:TypeId>c7db1641-5a98-47f6-a8d2-3d99c3212172</xr:TypeId>
+				<xr:ValueId>b8ee2a58-28c7-4c9c-9510-3d6ff7a90acc</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>РезонансДрайверРегистраторМария304</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Резонанс: драйвер регистратора Мария304Т</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Резонанс: драйвер реєстратора Марія304Т</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment>Обработка Резонанс для работы с фискальным регистратором Мария 304Т, 301МТМ</Comment>
+			<UseStandardCommands>true</UseStandardCommands>
+			<DefaultForm>DataProcessor.РезонансДрайверРегистраторМария304.Form.Форма</DefaultForm>
+			<AuxiliaryForm/>
+			<IncludeHelpInContents>false</IncludeHelpInContents>
+			<ExtendedPresentation/>
+			<Explanation/>
+		</Properties>
+		<ChildObjects>
+			<Form>Форма</Form>
+			<Form>ФормаНастройки</Form>
+			<Form>ФормаУправления</Form>
+		</ChildObjects>
+	</DataProcessor>
+</MetaDataObject>

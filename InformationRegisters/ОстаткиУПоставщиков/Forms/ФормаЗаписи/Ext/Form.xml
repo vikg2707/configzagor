@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<InputField name="Поставщик" id="16">
+			<DataPath>Запись.Поставщик</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПоставщикКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ПоставщикРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<InputField name="НоменклатураПоставщика" id="13">
+			<DataPath>Запись.НоменклатураПоставщика</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="НоменклатураПоставщикаКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="НоменклатураПоставщикаРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="Номенклатура" id="4">
+			<DataPath>Запись.Номенклатура</DataPath>
+			<ContextMenu name="НоменклатураКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НоменклатураРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="Аптека" id="7">
+			<DataPath>Запись.Аптека</DataPath>
+			<ContextMenu name="АптекаКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="АптекаРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="Количество" id="10">
+			<DataPath>Запись.Количество</DataPath>
+			<ContextMenu name="КоличествоКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="КоличествоРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="ЦенаЗак" id="19">
+			<DataPath>Запись.ЦенаЗак</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ЦенаЗакКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="ЦенаЗакРасширеннаяПодсказка" id="21"/>
+		</InputField>
+		<InputField name="ЦенаРозн" id="22">
+			<DataPath>Запись.ЦенаРозн</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ЦенаРознКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="ЦенаРознРасширеннаяПодсказка" id="24"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.ОстаткиУПоставщиков</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>
